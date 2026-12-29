@@ -175,6 +175,10 @@ msgstr "วันสมโภชนักบุญสเตเฟน"
 msgid "Martes de Carnaval"
 msgstr "วันอังคารคาร์นิวัล"
 
+#. Assumption Day substitution.
+msgid "Sustitución de la Asunción"
+msgstr "ชดเชยวันแม่พระรับเกียรติยกขึ้นสวรรค์"
+
 #. Extremadura Day.
 msgid "Día de Extremadura"
 msgstr "วันเอกซ์เตรมาดูรา"
@@ -222,6 +226,10 @@ msgstr "วันอีดิ้ลอัฎฮา"
 #. Saint Francis Xavier's Day.
 msgid "San Francisco Javier"
 msgstr "วันสมโภชนักบุญฟรังซิสเซเวียร์"
+
+#. Anniversary of the first Basque Government.
+msgid "Aniversario del primer Gobierno Vasco"
+msgstr "วันครบรอบการก่อตั้งรัฐบาลแคว้นบาสก์ชุดแรก"
 
 #. País Vasco Day.
 msgid "Día del País Vasco"

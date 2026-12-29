@@ -175,6 +175,10 @@ msgstr "Saint Stephen's Day"
 msgid "Martes de Carnaval"
 msgstr "Shrove Tuesday"
 
+#. Assumption Day substitution.
+msgid "Sustitución de la Asunción"
+msgstr "Assumption Day Substitution"
+
 #. Extremadura Day.
 msgid "Día de Extremadura"
 msgstr "Extremadura Day"
@@ -222,6 +226,10 @@ msgstr "Eid al-Adha"
 #. Saint Francis Xavier's Day.
 msgid "San Francisco Javier"
 msgstr "Saint Francis Xavier's Day"
+
+#. Anniversary of the first Basque Government.
+msgid "Aniversario del primer Gobierno Vasco"
+msgstr "Anniversary of the first Basque Government"
 
 #. País Vasco Day.
 msgid "Día del País Vasco"

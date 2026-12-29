@@ -175,6 +175,10 @@ msgstr ""
 msgid "Martes de Carnaval"
 msgstr ""
 
+#. Assumption Day substitution.
+msgid "Sustitución de la Asunción"
+msgstr ""
+
 #. Extremadura Day.
 msgid "Día de Extremadura"
 msgstr ""
@@ -221,6 +225,10 @@ msgstr ""
 
 #. Saint Francis Xavier's Day.
 msgid "San Francisco Javier"
+msgstr ""
+
+#. Anniversary of the first Basque Government.
+msgid "Aniversario del primer Gobierno Vasco"
 msgstr ""
 
 #. País Vasco Day.

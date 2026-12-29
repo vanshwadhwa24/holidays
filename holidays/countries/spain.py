@@ -48,6 +48,7 @@ class Spain(
         * [2024](https://web.archive.org/web/20240401192304/https://www.boe.es/buscar/doc.php?id=BOE-A-2023-22014)
         * [2025](https://web.archive.org/web/20241226214918/https://www.boe.es/buscar/doc.php?id=BOE-A-2024-21316)
         * [2026](https://web.archive.org/web/20251028115438/https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667)
+        * [2027](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21254)
 
     Subdivisions Holidays References:
         * Barcelona:
@@ -113,7 +114,8 @@ class Spain(
             * [2025](https://web.archive.org/web/20250622235218/https://www.lexnavarra.navarra.es/detalle.asp?r=57122)
             * [2026](https://web.archive.org/web/20251028120003/https://www.lexnavarra.navarra.es/detalle.asp?r=57937)
 
-    Holidays checked with official sources for 2008-2026 only.
+    Holidays checked with official sources for 2008-2027 only.
+    Ceuta and Melilla 2027 holidays are not checked yet.
 
     Barcelona city holidays checked with official sources for 2012-2026 only.
     """
@@ -550,7 +552,7 @@ class Spain(
             # Labor Day.
             self._move_holiday(self._add_labor_day(tr("Fiesta del Trabajo")))
 
-        if self._year != 2021:
+        if self._year not in {2021, 2027}:
             # Day of the Canary Islands.
             self._move_holiday(self._add_holiday_may_30(tr("Día de Canarias")))
 
@@ -607,6 +609,10 @@ class Spain(
             # Saint Joseph's Day.
             self._move_holiday(self._add_saint_josephs_day(tr("San José")))
 
+        if self._year == 2027:
+            # Assumption Day substitution.
+            self._add_holiday(tr("Sustitución de la Asunción"), OCT, 11)
+
         # Maundy Thursday.
         self._add_holy_thursday(tr("Jueves Santo"))
 
@@ -633,7 +639,7 @@ class Spain(
         self._move_holiday(self._add_christmas_day(tr("Natividad del Señor")))
 
     def _populate_subdiv_ga_public_holidays(self):
-        if self._year in {2008, 2009, 2010, 2011, 2019, 2020, 2021, 2026}:
+        if self._year in {2008, 2009, 2010, 2011, 2019, 2020, 2021, 2026, 2027}:
             # Saint Joseph's Day.
             self._move_holiday(self._add_saint_josephs_day(tr("San José")))
 
@@ -750,10 +756,14 @@ class Spain(
             # Saint Joseph's Day.
             self._move_holiday(self._add_saint_josephs_day(tr("San José")))
 
+        if self._year == 2027:
+            # Assumption Day.
+            self._move_holiday(self._add_assumption_of_mary_day(tr("Asunción de la Virgen")))
+
         # Maundy Thursday.
         self._add_holy_thursday(tr("Jueves Santo"))
 
-        if self._year != 2010:
+        if self._year not in {2010, 2027}:
             # Madrid Day.
             self._move_holiday(self._add_holiday_may_2(tr("Fiesta de la Comunidad de Madrid")))
 
@@ -848,7 +858,7 @@ class Spain(
             # Epiphany.
             self._move_holiday(self._add_epiphany_day(tr("Epifanía del Señor")))
 
-        if self._year in {2008, 2009, 2010, 2012, 2014, 2015, 2019, 2020, 2021, 2026}:
+        if self._year in {2008, 2009, 2010, 2012, 2014, 2015, 2019, 2020, 2021, 2026, 2027}:
             # Saint Joseph's Day.
             self._add_saint_josephs_day(tr("San José"))
 
@@ -866,8 +876,9 @@ class Spain(
             # All Saints' Day.
             self._move_holiday(self._add_all_saints_day(tr("Todos los Santos")))
 
-        # Saint Francis Xavier's Day.
-        self._move_holiday(self._add_holiday_dec_3(tr("San Francisco Javier")))
+        if self._year != 2027:
+            # Saint Francis Xavier's Day.
+            self._move_holiday(self._add_holiday_dec_3(tr("San Francisco Javier")))
 
         if self._year == 2020:
             # Constitution Day.
@@ -879,13 +890,17 @@ class Spain(
     def _populate_subdiv_pv_public_holidays(self):
         # Add when Epiphany (non-País Vasco Day years), Assumption Day,
         # or All Saints' Day falls on Sunday.
-        if (
+        if self._year != 2027 and (
             ((self._year <= 2010 or self._year >= 2015) and self._is_sunday(JAN, 6))
             or self._is_sunday(AUG, 15)
             or self._is_sunday(NOV, 1)
         ):
             # Saint Joseph's Day.
             self._add_saint_josephs_day(tr("San José"))
+
+        if self._year == 2027:
+            # Anniversary of the first Basque Government.
+            self._add_holiday(tr("Aniversario del primer Gobierno Vasco"), OCT, 7)
 
         # Maundy Thursday.
         self._add_holy_thursday(tr("Jueves Santo"))
@@ -952,7 +967,7 @@ class Spain(
             # Labor Day.
             self._move_holiday(self._add_labor_day(tr("Fiesta del Trabajo")))
 
-        if self._year >= 2019:
+        if self._year >= 2019 and self._year != 2027:
             # Saint John the Baptist.
             self._add_saint_johns_day(tr("San Juan"))
 
