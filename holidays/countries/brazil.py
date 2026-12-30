@@ -29,6 +29,7 @@ class Brazil(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
         * [Lei n. 662, de 6.04.1949](https://web.archive.org/web/20240913060643/https://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-662-6-abril-1949-347136-publicacaooriginal-1-pl.html)
         * [Lei n. 14.759, de 21.12.2023](https://web.archive.org/web/20250402234552/https://www2.camara.leg.br/legin/fed/lei/2023/lei-14759-21-dezembro-2023-795091-publicacaooriginal-170522-pl.html)
         * [Portaria MGI n. 11.460, de 29.12.2025](https://web.archive.org/web/20251231172054/https://www.in.gov.br/en/web/dou/-/portaria-mgi-n-11.460-de-29-de-dezembro-de-2025-678388627)
+        * [Portaria MGI n. 10.334, de 28.12.2026](https://www.in.gov.br/web/dou/-/portaria-mgi-n-10.334-de-28-de-dezembro-de-2026-753080987)
 
     Subdivisions Holidays References:
         * Parana:
@@ -188,7 +189,12 @@ class Brazil(ObservedHolidayBase, ChristianHolidays, InternationalHolidays):
         self._add_corpus_christi_day(tr("Corpus Christi"))
 
         # Public Servant's Day.
-        self._add_holiday_oct_28(tr("Dia do Servidor Público"))
+        # Portaria MGI n. 10.334, de 28.12.2026 moves the 2027 observance to November 1.
+        name = tr("Dia do Servidor Público")
+        if self._year == 2027:
+            self._add_holiday_nov_1(name)
+        else:
+            self._add_holiday_oct_28(name)
 
         # Christmas Eve.
         self._add_christmas_eve(tr("Véspera de Natal"))

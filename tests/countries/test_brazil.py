@@ -213,7 +213,11 @@ class TestBrazil(CommonCountryTests, TestCase):
     def test_public_servants_day(self):
         name = "Dia do Servidor Público"
         self.assertNoHolidayName(name)
-        self.assertOptionalHolidayName(name, (f"{year}-10-28" for year in self.full_range))
+        self.assertOptionalHolidayName(
+            name, (f"{year}-10-28" for year in set(self.full_range) - {2027})
+        )
+        self.assertOptionalHolidayName(name, "2027-11-01")
+        self.assertNoOptionalHoliday("2027-10-28")
 
     def test_christmas_eve(self):
         name = "Véspera de Natal"
