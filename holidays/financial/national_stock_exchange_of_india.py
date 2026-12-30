@@ -237,6 +237,7 @@ class NationalStockExchangeOfIndiaHinduHolidays(_CustomHinduHolidays):
     MAHAVIR_JAYANTI_DATES = {
         2010: (MAR, 28),
         2016: (APR, 19),
+        2027: (APR, 19),
     }
 
     RAM_NAVAMI_DATES = {

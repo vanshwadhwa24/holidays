@@ -195,6 +195,8 @@ class TestNationalStockExchangeOfIndia(CommonFinancialTests, TestCase):
             "2023-04-04",
             "2024-04-21",
             "2025-04-10",
+            "2026-03-31",
+            "2027-04-19",
         )
         self.assertNonObservedHolidayName(name, range(2006, 2036))
         self.assertNoNonObservedHolidayName(name, range(self.start_year, 2006))
