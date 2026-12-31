@@ -17,7 +17,7 @@ class Cboe(NewYorkStockExchange):
     """Cboe Global Markets holidays.
 
     References:
-        * [Hours & Holidays](https://web.archive.org/web/20261231145000/https://www.cboe.com/about/hours/us-options/)
+        * [Hours & Holidays](https://www.cboe.com/about/hours/us-options/)
     """
 
     market = "XCBO"
