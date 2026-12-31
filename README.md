@@ -2032,6 +2032,13 @@ code when available. The following financial markets are available:
 <td></td>
 </tr>
 <tr>
+<td>Cboe</td>
+<td>XCBO</td>
+<td>Cboe Global Markets holidays</td>
+<td><strong>en_US</strong>, gu, hi, kn, mr</td>
+<td>HALF_DAY</td>
+</tr>
+<tr>
 <td>Chicago Mercantile Exchange</td>
 <td>XCME</td>
 <td>Chicago Mercantile Exchange market holidays</td>

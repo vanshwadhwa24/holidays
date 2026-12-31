@@ -299,6 +299,7 @@ FINANCIAL: RegistryDict = {
     "bratislava_stock_exchange": ("BratislavaStockExchange", "XBRA", "BSSE"),
     "budapest_stock_exchange": ("BudapestStockExchange", "XBUD", "BET"),
     "bursa_malaysia": ("BursaMalaysia", "XKLS", "MYX"),
+    "cboe": ("Cboe", "XCBO", "CBOE"),
     "chicago_mercantile_exchange": ("ChicagoMercantileExchange", "XCME", "CME"),
     "dubai_financial_market": ("DubaiFinancialMarket", "XDFM", "DFM"),
     "euronext": (
