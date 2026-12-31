@@ -151,7 +151,9 @@ class Taiwan(ObservedHolidayBase, ChineseCalendarHolidays, InternationalHolidays
         # Chinese New Year's Eve.
         name = tr("農曆除夕")
         if self._year >= 2026:
-            dts_observed_forward.add(self._add_chinese_day_before_new_years_eve(name))
+            # The day before Chinese New Year's Eve, a separate holiday since 2026.
+            name_eve_eve = tr("小年夜")
+            dts_observed_forward.add(self._add_chinese_day_before_new_years_eve(name_eve_eve))
         dts_observed_forward.add(self._add_chinese_new_years_eve(name))
 
         # Chinese New Year.

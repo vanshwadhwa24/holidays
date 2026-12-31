@@ -14,11 +14,11 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Holidays 0.111\n"
+"Project-Id-Version: Holidays 0.112\n"
 "Report-Msgid-Bugs-To: l10n@vacanza.dev\n"
 "POT-Creation-Date: 2023-11-24 16:16+0700\n"
-"PO-Revision-Date: 2026-12-11 10:00+0900\n"
-"Last-Translator: Baek Seunghyeon <hyunever100@gmail.com>\n"
+"PO-Revision-Date: 2026-12-31 20:33+0530\n"
+"Last-Translator: Vansh Wadhwa <vanshreads@gmail.com>\n"
 "Language-Team: Holidays Localization Team\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
@@ -54,6 +54,10 @@ msgstr "개국기념일"
 #. Chinese New Year's Eve.
 msgid "農曆除夕"
 msgstr "춘절 전날"
+
+#. The day before Chinese New Year's Eve, a separate holiday since 2026.
+msgid "小年夜"
+msgstr "춘절 이틀 전"
 
 #. Chinese New Year.
 msgid "春節"

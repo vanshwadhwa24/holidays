@@ -151,6 +151,7 @@ class TestTaiwan(CommonCountryTests, WorkingDayTests, TestCase):
 
     def test_chinese_new_year(self):
         name_eve = "農曆除夕"
+        name_eve_eve = "小年夜"
         name = "春節"
         self.assertHolidayName(
             name_eve,
@@ -169,10 +170,11 @@ class TestTaiwan(CommonCountryTests, WorkingDayTests, TestCase):
             "2023-01-21",
             "2024-02-09",
             "2025-01-28",
-            "2026-02-15",
             "2026-02-16",
         )
         self.assertHolidayName(name_eve, self.full_range)
+        self.assertHolidayName(name_eve_eve, "2026-02-15", "2027-02-04")
+        self.assertNoHolidayName(name_eve_eve, range(self.start_year, 2026))
         self.assertHolidayName(
             name,
             "2020-01-25",
@@ -204,8 +206,8 @@ class TestTaiwan(CommonCountryTests, WorkingDayTests, TestCase):
             "2013-02-13",
             "2016-02-11",
             "2023-01-25",
-            "2026-02-20",
         )
+        obs_eve_eve_dts = ("2026-02-20",)
         obs_dts = (
             "1998-01-31",
             "2003-02-04",
@@ -232,8 +234,9 @@ class TestTaiwan(CommonCountryTests, WorkingDayTests, TestCase):
             "2024-02-13",
         )
         self.assertHolidayName(f"{name_eve}（補假）", obs_eve_dts)
+        self.assertHolidayName(f"{name_eve_eve}（補假）", obs_eve_eve_dts)
         self.assertHolidayName(f"{name}（補假）", obs_dts)
-        self.assertNoNonObservedHoliday(obs_eve_dts, obs_dts)
+        self.assertNoNonObservedHoliday(obs_eve_dts, obs_eve_eve_dts, obs_dts)
 
     def test_taoism_day(self):
         name = "道教節"

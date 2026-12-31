@@ -14,11 +14,11 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Holidays 0.86\n"
+"Project-Id-Version: Holidays 0.112\n"
 "Report-Msgid-Bugs-To: l10n@vacanza.dev\n"
 "POT-Creation-Date: 2023-11-24 16:16+0700\n"
-"PO-Revision-Date: 2025-11-19 17:51+0800\n"
-"Last-Translator: Peter Chen <petercpg@gmail.com>\n"
+"PO-Revision-Date: 2026-12-31 20:33+0530\n"
+"Last-Translator: Vansh Wadhwa <vanshreads@gmail.com>\n"
 "Language-Team: Holidays Localization Team\n"
 "Language: th\n"
 "MIME-Version: 1.0\n"
@@ -54,6 +54,10 @@ msgstr "วันสถาปนาสาธารณรัฐจีน(ไต�
 #. Chinese New Year's Eve.
 msgid "農曆除夕"
 msgstr "วันก่อนวันตรุษจีน"
+
+#. The day before Chinese New Year's Eve, a separate holiday since 2026.
+msgid "小年夜"
+msgstr "สองวันก่อนวันตรุษจีน"
 
 #. Chinese New Year.
 msgid "春節"
