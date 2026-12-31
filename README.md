@@ -2102,6 +2102,13 @@ code when available. The following financial markets are available:
 <td></td>
 </tr>
 <tr>
+<td>Jamaica Stock Exchange</td>
+<td>XJAM</td>
+<td>Jamaica Stock Exchange (JSE) holidays</td>
+<td><strong>en_JM</strong>, en_US, hi, ur_PK</td>
+<td></td>
+</tr>
+<tr>
 <td>Japan Exchange</td>
 <td>XJPX</td>
 <td>Japan Exchange Group (JPX) market holidays</td>

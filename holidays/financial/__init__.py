@@ -66,6 +66,7 @@ if TYPE_CHECKING:  # Static analysis only. Runtime names are loaded lazily below
     from holidays.financial.hong_kong_stock_exchange import HongKongStockExchange, XHKG, HKEX, SEHK
     from holidays.financial.ice_futures_europe import IceFuturesEurope, ICEFuturesEurope, IFEU
     from holidays.financial.indonesia_stock_exchange import IndonesiaStockExchange, XIDX, IDX
+    from holidays.financial.jamaica_stock_exchange import JamaicaStockExchange, XJAM
     from holidays.financial.japan_exchange import JapanExchange, XJPX, JPX, TSE, OSE
     from holidays.financial.johannesburg_stock_exchange import JohannesburgStockExchange, JSE, XJSE
     from holidays.financial.korea_exchange import KoreaExchange, KRX, XKRX

@@ -320,6 +320,7 @@ FINANCIAL: RegistryDict = {
     "hong_kong_stock_exchange": ("HongKongStockExchange", "XHKG", "HKEX", "SEHK"),
     "ice_futures_europe": ("IceFuturesEurope", "IFEU", "ICEFuturesEurope"),
     "indonesia_stock_exchange": ("IndonesiaStockExchange", "XIDX", "IDX"),
+    "jamaica_stock_exchange": ("JamaicaStockExchange", "XJAM"),
     "japan_exchange": ("JapanExchange", "XJPX", "JPX", "TSE", "OSE"),
     "johannesburg_stock_exchange": ("JohannesburgStockExchange", "XJSE", "JSE"),
     "korea_exchange": ("KoreaExchange", "XKRX", "KRX"),
